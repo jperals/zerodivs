@@ -12,7 +12,7 @@ app.use(VueClipboard, {
   autoSetContainer: true
 });
 app.use(VueMatomo, {
-  host: 'https://zerodivs.matomo.cloud/',
+  host: 'https://130.61.138.166/matomo',
   siteId: 1
 });
 
